@@ -6,7 +6,7 @@ Muse 邀请码分享
 Muse 是 Meta 的个人 AI 智能体，有自己的云端电脑，能跑定时任务、做产品、管生活。
 
 ## 我的邀请码
-UM2I7S
+ZCNAU0
 
 ## 邀请链接
 https://muse.ai/join
